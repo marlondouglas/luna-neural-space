@@ -1,5 +1,6 @@
 {
-  "versaoManifesto": 1,
+  "versaoManifesto": 2,
+  "heartbeatUrl": "https://marlon-tiffany.tail7759a9.ts.net:8443/heartbeat",
   "anuncios": [
     {
       "id": "studio-tiffany-michele",
