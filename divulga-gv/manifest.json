@@ -1,0 +1,16 @@
+{
+  "versaoManifesto": 1,
+  "anuncios": [
+    {
+      "id": "studio-tiffany-michele",
+      "anunciante": "Studio Tiffany & Michele",
+      "titulo": "Spa e estética",
+      "url": "https://raw.githubusercontent.com/marlondouglas/luna-neural-space/main/divulga-gv/videos/studio-tiffany-michele-v1.mp4",
+      "sha256": "9fb88ea76b145d91de18e093b180adfff39ac58aa2bf01fc71b0bb13543cbfdc",
+      "versao": 1,
+      "ordem": 0,
+      "peso": 1,
+      "ativo": true
+    }
+  ]
+}
