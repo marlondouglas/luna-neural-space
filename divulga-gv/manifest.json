@@ -11,6 +11,17 @@
       "ordem": 0,
       "peso": 1,
       "ativo": true
+    },
+    {
+      "id": "divulga-car-gv",
+      "anunciante": "Divulga Car GV",
+      "titulo": "Divulgue aqui sua empresa",
+      "url": "https://raw.githubusercontent.com/marlondouglas/luna-neural-space/main/divulga-gv/videos/divulga-car-gv-v1.mp4",
+      "sha256": "a3343b04858fee5934dccbc36df68e34fcfc94220d4ee4ab6962cb52bafc6af9",
+      "versao": 1,
+      "ordem": 99,
+      "peso": 1,
+      "ativo": true
     }
   ]
 }
