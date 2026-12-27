@@ -1,0 +1,26 @@
+name: Publicar Rota GV
+on:
+  push:
+    paths:
+      - '.github/workflows/publicar-release.yml'
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Baixar APK do APKVault e montar manifestos
+        run: |
+          curl -L -o rota-gv-0.1.77-android.apk https://apkvault.io/api/v1/store/apps/rota-gv/download
+          echo "f52a4b0240de8922d2f866c3f1652ba5d15519211e907c63f4a742c6c691c71e  rota-gv-0.1.77-android.apk" | sha256sum -c -
+          for f in update-manifest.json update-manifest-mobile.json update-manifest-car.json; do
+            cat > $f <<'JSON'
+          {"versionCode":177,"versionName":"0.1.77","apkUrl":"https://apkvault.io/api/v1/store/apps/rota-gv/download","sha256":"f52a4b0240de8922d2f866c3f1652ba5d15519211e907c63f4a742c6c691c71e","apkSize":70481589,"minSdk":26,"channel":"stable"}
+          JSON
+          done
+      - name: Criar release v0.1.77
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create v0.1.77 rota-gv-0.1.77-android.apk update-manifest.json update-manifest-mobile.json update-manifest-car.json --title "Rota GV 0.1.77" --notes "App unico Android que se ajusta a multimidia, tablet e celular. Home nova, Luna e olho para ocultar valores." --latest
